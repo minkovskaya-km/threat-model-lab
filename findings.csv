@@ -1,0 +1,196 @@
+﻿ID;Элемент;Описание угрозы;Критичность;STRIDE (по префиксу)
+INP03;Веб-приложение (Frontend);Server Side Include (SSI) Injection;High;Tampering
+INP05;Веб-приложение (Frontend);Command Line Execution through SQL Injection;Very High;Tampering
+AA01;Веб-приложение (Frontend);Authentication Abuse/ByPass;Medium;Spoofing
+DS01;Веб-приложение (Frontend);Excavation;Medium;Information Disclosure
+DE02;Веб-приложение (Frontend);Double Encoding;Medium;Information Disclosure
+AC01;Веб-приложение (Frontend);Privilege Abuse;Medium;Elevation of Privilege
+DO01;Веб-приложение (Frontend);Flooding;Medium;Denial of Service
+HA01;Веб-приложение (Frontend);Path Traversal;Very High;Tampering
+DO02;Веб-приложение (Frontend);Excessive Allocation;Medium;Denial of Service
+INP08;Веб-приложение (Frontend);Format String Injection;High;Tampering
+INP09;Веб-приложение (Frontend);LDAP Injection;High;Tampering
+INP10;Веб-приложение (Frontend);Parameter Injection;Medium;Tampering
+INP11;Веб-приложение (Frontend);Relative Path Traversal;High;Tampering
+INP14;Веб-приложение (Frontend);Input Data Manipulation;Medium;Tampering
+CR03;Веб-приложение (Frontend);Dictionary-based Password Attack;High;Information Disclosure
+DS03;Веб-приложение (Frontend);Footprinting;Very Low;Information Disclosure
+AC06;Веб-приложение (Frontend);Using Malicious Files;Very High;Elevation of Privilege
+HA03;Веб-приложение (Frontend);Web Application Fingerprinting;Low;Tampering
+SC02;Веб-приложение (Frontend);XSS Targeting Non-Script Elements;Very High;Tampering
+SC03;Веб-приложение (Frontend);Embedding Scripts within Scripts;High;Tampering
+INP16;Веб-приложение (Frontend);PHP Remote File Inclusion;High;Tampering
+AA02;Веб-приложение (Frontend);Principal Spoof;Medium;Spoofing
+DS04;Веб-приложение (Frontend);XSS Targeting Error Pages;Medium;Information Disclosure
+SC04;Веб-приложение (Frontend);XSS Using Alternate Syntax;High;Tampering
+CR05;Веб-приложение (Frontend);Encryption Brute Forcing;Low;Information Disclosure
+SC05;Веб-приложение (Frontend);Removing Important Client Functionality;High;Tampering
+INP17;Веб-приложение (Frontend);XSS Using MIME Type Mismatch;Medium;Tampering
+AA03;Веб-приложение (Frontend);Exploitation of Trusted Credentials;High;Spoofing
+AC09;Веб-приложение (Frontend);Functionality Misuse;Medium;Elevation of Privilege
+INP18;Веб-приложение (Frontend);Fuzzing and observing application log data/errors for application mapping;Low;Tampering
+AA04;Веб-приложение (Frontend);Exploiting Trust in Client;High;Spoofing
+INP19;Веб-приложение (Frontend);XML External Entities Blowup;Medium;Tampering
+AC11;Веб-приложение (Frontend);Session Credential Falsification through Manipulation;Medium;Elevation of Privilege
+INP21;Веб-приложение (Frontend);DTD Injection;Medium;Tampering
+INP22;Веб-приложение (Frontend);XML Attribute Blowup;High;Tampering
+INP28;Веб-приложение (Frontend);XSS Targeting URI Placeholders;High;Tampering
+INP29;Веб-приложение (Frontend);XSS Using Doubled Characters;Medium;Tampering
+INP34;Веб-приложение (Frontend);SOAP Array Overflow;High;Tampering
+INP36;Веб-приложение (Frontend);HTTP Response Smuggling;Medium;Tampering
+INP37;Веб-приложение (Frontend);HTTP Request Smuggling;High;Tampering
+AC16;Веб-приложение (Frontend);Session Credential Falsification through Prediction;High;Elevation of Privilege
+AC17;Веб-приложение (Frontend);Session Hijacking - ServerSide;Very High;Elevation of Privilege
+INP03;API-шлюз;Server Side Include (SSI) Injection;High;Tampering
+INP05;API-шлюз;Command Line Execution through SQL Injection;Very High;Tampering
+AA01;API-шлюз;Authentication Abuse/ByPass;Medium;Spoofing
+DS01;API-шлюз;Excavation;Medium;Information Disclosure
+DE02;API-шлюз;Double Encoding;Medium;Information Disclosure
+AC01;API-шлюз;Privilege Abuse;Medium;Elevation of Privilege
+DO01;API-шлюз;Flooding;Medium;Denial of Service
+HA01;API-шлюз;Path Traversal;Very High;Tampering
+DO02;API-шлюз;Excessive Allocation;Medium;Denial of Service
+INP08;API-шлюз;Format String Injection;High;Tampering
+INP09;API-шлюз;LDAP Injection;High;Tampering
+INP10;API-шлюз;Parameter Injection;Medium;Tampering
+INP11;API-шлюз;Relative Path Traversal;High;Tampering
+INP14;API-шлюз;Input Data Manipulation;Medium;Tampering
+DS03;API-шлюз;Footprinting;Very Low;Information Disclosure
+AC06;API-шлюз;Using Malicious Files;Very High;Elevation of Privilege
+HA03;API-шлюз;Web Application Fingerprinting;Low;Tampering
+SC02;API-шлюз;XSS Targeting Non-Script Elements;Very High;Tampering
+SC03;API-шлюз;Embedding Scripts within Scripts;High;Tampering
+INP16;API-шлюз;PHP Remote File Inclusion;High;Tampering
+AA02;API-шлюз;Principal Spoof;Medium;Spoofing
+DS04;API-шлюз;XSS Targeting Error Pages;Medium;Information Disclosure
+SC04;API-шлюз;XSS Using Alternate Syntax;High;Tampering
+CR05;API-шлюз;Encryption Brute Forcing;Low;Information Disclosure
+SC05;API-шлюз;Removing Important Client Functionality;High;Tampering
+INP17;API-шлюз;XSS Using MIME Type Mismatch;Medium;Tampering
+AA03;API-шлюз;Exploitation of Trusted Credentials;High;Spoofing
+AC09;API-шлюз;Functionality Misuse;Medium;Elevation of Privilege
+INP18;API-шлюз;Fuzzing and observing application log data/errors for application mapping;Low;Tampering
+AA04;API-шлюз;Exploiting Trust in Client;High;Spoofing
+INP19;API-шлюз;XML External Entities Blowup;Medium;Tampering
+AC11;API-шлюз;Session Credential Falsification through Manipulation;Medium;Elevation of Privilege
+INP21;API-шлюз;DTD Injection;Medium;Tampering
+INP22;API-шлюз;XML Attribute Blowup;High;Tampering
+INP28;API-шлюз;XSS Targeting URI Placeholders;High;Tampering
+INP29;API-шлюз;XSS Using Doubled Characters;Medium;Tampering
+INP34;API-шлюз;SOAP Array Overflow;High;Tampering
+INP36;API-шлюз;HTTP Response Smuggling;Medium;Tampering
+INP37;API-шлюз;HTTP Request Smuggling;High;Tampering
+AC16;API-шлюз;Session Credential Falsification through Prediction;High;Elevation of Privilege
+AC17;API-шлюз;Session Hijacking - ServerSide;Very High;Elevation of Privilege
+INP03;Сервис заказов;Server Side Include (SSI) Injection;High;Tampering
+AA01;Сервис заказов;Authentication Abuse/ByPass;Medium;Spoofing
+DS01;Сервис заказов;Excavation;Medium;Information Disclosure
+DE02;Сервис заказов;Double Encoding;Medium;Information Disclosure
+AC01;Сервис заказов;Privilege Abuse;Medium;Elevation of Privilege
+DO01;Сервис заказов;Flooding;Medium;Denial of Service
+DO02;Сервис заказов;Excessive Allocation;Medium;Denial of Service
+INP08;Сервис заказов;Format String Injection;High;Tampering
+INP11;Сервис заказов;Relative Path Traversal;High;Tampering
+CR03;Сервис заказов;Dictionary-based Password Attack;High;Information Disclosure
+DS03;Сервис заказов;Footprinting;Very Low;Information Disclosure
+AC06;Сервис заказов;Using Malicious Files;Very High;Elevation of Privilege
+HA03;Сервис заказов;Web Application Fingerprinting;Low;Tampering
+SC02;Сервис заказов;XSS Targeting Non-Script Elements;Very High;Tampering
+SC03;Сервис заказов;Embedding Scripts within Scripts;High;Tampering
+AA02;Сервис заказов;Principal Spoof;Medium;Spoofing
+DS04;Сервис заказов;XSS Targeting Error Pages;Medium;Information Disclosure
+SC04;Сервис заказов;XSS Using Alternate Syntax;High;Tampering
+CR05;Сервис заказов;Encryption Brute Forcing;Low;Information Disclosure
+SC05;Сервис заказов;Removing Important Client Functionality;High;Tampering
+INP17;Сервис заказов;XSS Using MIME Type Mismatch;Medium;Tampering
+AA03;Сервис заказов;Exploitation of Trusted Credentials;High;Spoofing
+AC09;Сервис заказов;Functionality Misuse;Medium;Elevation of Privilege
+INP18;Сервис заказов;Fuzzing and observing application log data/errors for application mapping;Low;Tampering
+AA04;Сервис заказов;Exploiting Trust in Client;High;Spoofing
+INP19;Сервис заказов;XML External Entities Blowup;Medium;Tampering
+AC11;Сервис заказов;Session Credential Falsification through Manipulation;Medium;Elevation of Privilege
+INP21;Сервис заказов;DTD Injection;Medium;Tampering
+INP22;Сервис заказов;XML Attribute Blowup;High;Tampering
+INP28;Сервис заказов;XSS Targeting URI Placeholders;High;Tampering
+INP29;Сервис заказов;XSS Using Doubled Characters;Medium;Tampering
+INP34;Сервис заказов;SOAP Array Overflow;High;Tampering
+INP36;Сервис заказов;HTTP Response Smuggling;Medium;Tampering
+INP37;Сервис заказов;HTTP Request Smuggling;High;Tampering
+AC16;Сервис заказов;Session Credential Falsification through Prediction;High;Elevation of Privilege
+AC17;Сервис заказов;Session Hijacking - ServerSide;Very High;Elevation of Privilege
+AC01;БД заказов (персональные данные);Privilege Abuse;Medium;Elevation of Privilege
+DO02;БД заказов (персональные данные);Excessive Allocation;Medium;Denial of Service
+CR05;БД заказов (персональные данные);Encryption Brute Forcing;Low;Information Disclosure
+DE04;БД заказов (персональные данные);Audit Log Manipulation;High;Information Disclosure
+AC01;Хранилище сессий (Redis);Privilege Abuse;Medium;Elevation of Privilege
+DO02;Хранилище сессий (Redis);Excessive Allocation;Medium;Denial of Service
+CR05;Хранилище сессий (Redis);Encryption Brute Forcing;Low;Information Disclosure
+DE04;Хранилище сессий (Redis);Audit Log Manipulation;High;Information Disclosure
+CR01;HTTP-запрос (каталог, корзина, оформление);Session Sidejacking;High;Information Disclosure
+DE01;HTTP-запрос (каталог, корзина, оформление);Interception;Medium;Information Disclosure
+AC05;HTTP-запрос (каталог, корзина, оформление);Content Spoofing;Medium;Elevation of Privilege
+DE03;HTTP-запрос (каталог, корзина, оформление);Sniffing Attacks;Medium;Information Disclosure
+CR06;HTTP-запрос (каталог, корзина, оформление);Communication Channel Manipulation;High;Information Disclosure
+CR08;HTTP-запрос (каталог, корзина, оформление);Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;HTTP-запрос (каталог, корзина, оформление);Data Leak;Very High;Information Disclosure
+DR01;HTTP-запрос (каталог, корзина, оформление);Unprotected Sensitive Data;High;Information Disclosure
+CR01;Страница и cookie сессии;Session Sidejacking;High;Information Disclosure
+DE01;Страница и cookie сессии;Interception;Medium;Information Disclosure
+AC05;Страница и cookie сессии;Content Spoofing;Medium;Elevation of Privilege
+DE03;Страница и cookie сессии;Sniffing Attacks;Medium;Information Disclosure
+CR06;Страница и cookie сессии;Communication Channel Manipulation;High;Information Disclosure
+CR08;Страница и cookie сессии;Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Страница и cookie сессии;Data Leak;Very High;Information Disclosure
+DR01;Страница и cookie сессии;Unprotected Sensitive Data;High;Information Disclosure
+AC23;Страница и cookie сессии;Credentials Disclosure;High;Elevation of Privilege
+CR01;Проверка сессии;Session Sidejacking;High;Information Disclosure
+DE01;Проверка сессии;Interception;Medium;Information Disclosure
+AC05;Проверка сессии;Content Spoofing;Medium;Elevation of Privilege
+DE03;Проверка сессии;Sniffing Attacks;Medium;Information Disclosure
+CR06;Проверка сессии;Communication Channel Manipulation;High;Information Disclosure
+CR08;Проверка сессии;Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Проверка сессии;Data Leak;Very High;Information Disclosure
+DR01;Проверка сессии;Unprotected Sensitive Data;High;Information Disclosure
+AC23;Проверка сессии;Credentials Disclosure;High;Elevation of Privilege
+DE01;Вызов бизнес-логики;Interception;Medium;Information Disclosure
+AC05;Вызов бизнес-логики;Content Spoofing;Medium;Elevation of Privilege
+DE03;Вызов бизнес-логики;Sniffing Attacks;Medium;Information Disclosure
+CR06;Вызов бизнес-логики;Communication Channel Manipulation;High;Information Disclosure
+CR08;Вызов бизнес-логики;Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Вызов бизнес-логики;Data Leak;Very High;Information Disclosure
+DR01;Вызов бизнес-логики;Unprotected Sensitive Data;High;Information Disclosure
+DE01;Создание заказа;Interception;Medium;Information Disclosure
+AC05;Создание заказа;Content Spoofing;Medium;Elevation of Privilege
+DE03;Создание заказа;Sniffing Attacks;Medium;Information Disclosure
+CR06;Создание заказа;Communication Channel Manipulation;High;Information Disclosure
+CR08;Создание заказа;Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Создание заказа;Data Leak;Very High;Information Disclosure
+DR01;Создание заказа;Unprotected Sensitive Data;High;Information Disclosure
+DE01;Запись и чтение заказа;Interception;Medium;Information Disclosure
+AC05;Запись и чтение заказа;Content Spoofing;Medium;Elevation of Privilege
+DE03;Запись и чтение заказа;Sniffing Attacks;Medium;Information Disclosure
+CR06;Запись и чтение заказа;Communication Channel Manipulation;High;Information Disclosure
+CR08;Запись и чтение заказа;Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Запись и чтение заказа;Data Leak;Very High;Information Disclosure
+DR01;Запись и чтение заказа;Unprotected Sensitive Data;High;Information Disclosure
+DE01;Инициирование платежа;Interception;Medium;Information Disclosure
+AC05;Инициирование платежа;Content Spoofing;Medium;Elevation of Privilege
+DE03;Инициирование платежа;Sniffing Attacks;Medium;Information Disclosure
+CR06;Инициирование платежа;Communication Channel Manipulation;High;Information Disclosure
+CR08;Инициирование платежа;Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Инициирование платежа;Data Leak;Very High;Information Disclosure
+DR01;Инициирование платежа;Unprotected Sensitive Data;High;Information Disclosure
+DE01;Уведомление об оплате (callback);Interception;Medium;Information Disclosure
+AC05;Уведомление об оплате (callback);Content Spoofing;Medium;Elevation of Privilege
+DE03;Уведомление об оплате (callback);Sniffing Attacks;Medium;Information Disclosure
+CR06;Уведомление об оплате (callback);Communication Channel Manipulation;High;Information Disclosure
+CR08;Уведомление об оплате (callback);Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Уведомление об оплате (callback);Data Leak;Very High;Information Disclosure
+DR01;Уведомление об оплате (callback);Unprotected Sensitive Data;High;Information Disclosure
+DE01;Статус заказа;Interception;Medium;Information Disclosure
+AC05;Статус заказа;Content Spoofing;Medium;Elevation of Privilege
+DE03;Статус заказа;Sniffing Attacks;Medium;Information Disclosure
+CR06;Статус заказа;Communication Channel Manipulation;High;Information Disclosure
+CR08;Статус заказа;Client-Server Protocol Manipulation;Medium;Information Disclosure
+DS06;Статус заказа;Data Leak;Very High;Information Disclosure
+DR01;Статус заказа;Unprotected Sensitive Data;High;Information Disclosure
